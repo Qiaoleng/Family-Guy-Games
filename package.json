@@ -1,0 +1,18 @@
+{
+  "name": "shuiwei-family-game",
+  "version": "3.0.0",
+  "private": true,
+  "description": "水位 · 恶搞之家｜已读未回 3.0 · 离线视觉小说",
+  "scripts": {
+    "build": "node build.cjs",
+    "paths": "node simulate.cjs 1670",
+    "logic": "node continuity.cjs && node coverage.cjs text logic",
+    "test": "npm run paths && npm run logic && npm run build && node verify.cjs && python3 -I audit.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

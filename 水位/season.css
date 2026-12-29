@@ -1,0 +1,155 @@
+/* 已读未回 / 手绘片名，深蓝的雨窗在下层。 */
+.brand{top:12.4%}
+.brand h1,.compact:not(.tall) .brand h1,.tall .brand h1{font-size:0;line-height:0;margin:12px auto 6px;position:relative;display:grid;place-items:center}
+.title-art{display:block;width:114%;margin-left:0;max-width:none;filter:drop-shadow(0 2px 5px #040e15a8) drop-shadow(0 0 15px #f5db9521);user-select:none}
+.brandtop{font-size:17px;letter-spacing:5px}
+.brandroman{font:500 16px/1.5 var(--serif);letter-spacing:8.5px;opacity:.96;margin-left:10px}
+.tall .brand{top:36%}
+.tall .brandtop{font-size:15px}
+.tall .brand h1{margin:4px auto 3px;width:calc(var(--v)*34);max-width:285px}
+.tall .brandroman{font-size:14px;letter-spacing:6px}
+.tall.compact .brand{top:34%}
+.tall.compact .brand h1{width:calc(var(--v)*31)}
+.tall.compact .brandtop{font-size:14px}
+
+
+.tall .layer[data-frame="key_v_portrait"] .paint{height:73%;mask-image:linear-gradient(#000 68%,transparent 97%)}
+.tall .layer[data-frame="key_v_portrait"] .backdrop{object-position:50% 0;width:100%;height:auto}
+.tall.compact .layer[data-frame="key_v_portrait"] .paint{height:68%}
+.tall:has([data-frame="key_v_portrait"]) .homefade{background:linear-gradient(0deg,#061824,#08212bef 26%,#0b27327d 52%,transparent 70%)}
+/* 两个只在余暇和下班时出现的交互。 */
+.nightbook,.riverwalk{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);z-index:2;color:#f8f3e9;background:linear-gradient(148deg,#102b35fa,#11232df5);border:1px solid #fff2d53d;border-radius:22px;box-shadow:0 18px 100px #020e17a3,inset 0 0 45px #48888113;max-height:calc(100% - 185px);overflow:auto;scrollbar-width:thin;backdrop-filter:blur(17px)}
+.nightbook{width:min(740px,89%);padding:28px 32px}
+.dateTop,.nightbook footer,.maphead,.routebar{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.dateTop small,.maphead small{font-size:15px;color:#f8d59f;letter-spacing:3px}
+.dateTop h2,.maphead h2{margin:7px 0 2px;line-height:1.35;font:600 32px/1.27 var(--serif);letter-spacing:2px}
+.dateTop output{font:37px/1.2 var(--serif);color:var(--gold)}
+.dateTop output i{font:20px var(--sans);opacity:.65}
+.dateSlots{display:grid;gap:9px;margin:20px 0 22px}
+.dateitem{background:#eefffe09;border:1px solid #f5faff1c;gap:18px;padding:13px 22px;border-radius:12px;text-align:left;color:#fffcf3;justify-content:flex-start;transition:background .2s,border-color .2s}
+.dateitem time{font:21px/1.5 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:1px}
+.dateitem .avatar{width:52px;height:52px;border-radius:11px}
+.dateitem b{font-size:21px;font-weight:500}
+.dateitem small{display:block;color:#c0cfd0;font-size:16px;margin-top:4px}
+.dateitem i{margin-left:auto;display:grid;place-items:center;width:34px;height:34px;font:21px/1 var(--sans);background:#e9fcff0f;border:1px solid #ffffff35;border-radius:50%}
+.dateitem[aria-pressed=true]{background:#225550;border-color:#a4d8b3a6}
+.dateitem[aria-pressed=true] i{background:#ffe0ad;color:#1d453f;border-color:transparent;font-weight:700}
+.dateitem:hover{border-color:var(--gold)}
+.traffic{font-size:17px;line-height:1.55;color:#cedfdf;text-wrap:pretty}
+.traffic.rush{color:#ffbe99}
+.nightbook .gold{min-width:154px;padding:12px 18px}
+.riverwalk{width:min(895px,91%);padding:18px 23px 15px;top:52.5%}
+.maphead{padding:0 4px 14px}
+.maphead p{font:17px/1.6 var(--serif);max-width:58%;margin:0;text-wrap:pretty;color:#e6e5dc}
+.maphead h2{font-size:28px}
+.maparea{position:relative;width:100%;height:424px;overflow:hidden;border-radius:14px;isolation:isolate;box-shadow:0 0 0 1px #ffe7bb47}
+.townart,.water-sheen{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+.water-sheen{background-image:linear-gradient(111deg,transparent 43%,#fff9c966 49%,transparent 55%);background-size:300% 100%;mask-image:linear-gradient(transparent 32%,#000 45%,transparent 63%);animation:glint 8s ease-in-out infinite;opacity:.7}
+@keyframes glint{0%{background-position:100%}78%,100%{background-position:0%}}
+.walkpin,.maprow{background:#102d35ed;color:#fff8ec;gap:7px;white-space:nowrap}
+.walkpin{position:absolute;padding:9px 14px 9px 10px;transform:translate(-50%,-80%);border-radius:10px;box-shadow:0 4px 18px #0b151e94;border:1px solid #ffeecee0;font-size:18px;line-height:1.35;min-height:46px}
+.walkpin:after{content:'';position:absolute;top:100%;display:block;border:7px solid transparent;border-top-color:#ffefcf}
+.walkpin b{font-weight:500}
+.walkpin i,.maprow i{font:600 15px/1 var(--sans);border-radius:50%;width:23px;height:23px;display:grid;place-items:center;color:var(--gold);background:#fff5da18}
+.walkpin span,.maprow span{position:absolute;display:block;top:-4px;right:-4px;width:11px;height:11px;border-radius:50%;background:#ffb76d;box-shadow:0 0 0 3px #613f31a8,0 0 12px 3px #fff1c599;animation:beacon 1.8s ease-in-out infinite alternate}
+@keyframes beacon{to{box-shadow:0 0 0 6px #fdac4433,0 0 5px 1px #fffc}}
+.walkpin[aria-pressed=true],.maprow[aria-pressed=true],.walkpin:hover,.maprow:hover{background:#ffe6b9;color:var(--ink)}
+.walkpin[aria-pressed=true] i,.maprow[aria-pressed=true] i,.walkpin:hover i,.maprow:hover i{color:#19565b}
+.walklist{display:none}
+.routebar{padding-top:15px;gap:16px}
+.routebar b{display:block;font-size:18px;font-weight:500}
+.routebar small{display:block;font-size:15px;color:#b7cece;margin-top:4px}
+.routebar .passwalk{margin-left:auto;color:#e8dac6;flex:none;padding:10px}
+.passwalk:hover{color:#fff;text-decoration:underline}
+.routebar button.gold{min-width:131px}
+.routebar button.gold:disabled{opacity:.48}
+.tall .nightbook,.tall .riverwalk{width:min(95%,548px);max-height:calc(100% - 159px);padding:18px 15px;border-radius:17px}
+.tall .dateSlots{gap:8px;margin:15px 0}
+.tall .dateitem{padding:12px 11px;gap:11px}
+.tall .dateitem time{font-size:16px}
+.tall .dateitem b{font-size:18px}
+.tall .dateitem small{font-size:14px}
+.tall .dateitem i{width:27px;height:27px;font-size:17px}
+.tall .dateitem .avatar{width:46px;height:46px}
+.tall .dateTop h2,.tall .maphead h2{font-size:25px}
+.tall .dateTop small,.tall .maphead small{font-size:13px;letter-spacing:2px}
+.tall .traffic{font-size:15px}
+.tall .nightbook .gold{padding:9px 13px;min-width:102px;font-size:16px}
+.tall .maphead{padding:0 0 10px;gap:7px}
+.tall .maphead p{font:14.5px/1.42 var(--sans);width:49%;margin-left:auto}
+.tall .maphead h2{font-size:21px}
+.tall .maphead small{letter-spacing:0}
+.tall .maparea{height:auto;aspect-ratio:1.78}
+.tall .walkpin{padding:0;width:36px;height:36px;min-height:36px;border-radius:50%;transform:translate(-50%,-62%)}
+.tall .walkpin i{background:none;font-size:17px}
+.tall .walkpin b{display:none}
+.tall .walkpin span{width:8px;height:8px;top:0;right:0}
+.tall .walklist{display:grid;grid-template-columns:repeat(2,1fr);margin-top:12px;gap:8px}
+.tall .maprow{padding:8px 10px;border-radius:8px;min-height:44px;justify-content:flex-start;position:relative;font-size:16px;border:1px solid #ffe4bb2b}
+.tall .maprow span{position:static;margin-left:auto;width:7px;height:7px;animation:none;box-shadow:0 0 6px #ffd892b0}
+.tall .routebar{gap:4px;padding-top:13px}
+.tall .routebar b{font-size:15px}
+.tall .routebar small{font-size:13px;overflow-wrap:anywhere}
+.tall .routebar .passwalk{padding:10px 8px;font-size:15px}
+.tall .routebar button.gold{min-width:78px;padding:8px 10px;font-size:15px}
+.tall.compact .dateitem{padding:7px 11px}
+.tall.compact .dateitem .avatar{width:40px;height:40px}
+.tall.compact .dateSlots{margin:10px 0;gap:6px}
+.tall.compact .dateitem b{font-size:16px}
+.tall.compact .dateitem small{margin-top:1px}
+.tall.compact .nightbook,.tall.compact .riverwalk{padding:12px}
+.tall.compact .maphead p{display:none}
+.tall.compact .maphead>span{width:100%;display:flex;align-items:center;justify-content:space-between;flex-direction:row-reverse}
+.tall.compact .maphead h2{margin:0}
+.tall.compact .maparea{height:calc(var(--v)*25);aspect-ratio:auto}
+.tall.compact .maprow{min-height:37px;padding:3px 8px}
+.tall.compact .walklist{gap:5px;margin-top:8px}
+.tall.compact .routebar{padding-top:8px}
+
+.tall .layer[data-frame="key_v_portrait"] .backdrop{mask-image:linear-gradient(#000 68%,transparent 100%)}
+#stage:has(.riverwalk) .layer[data-frame="map_v_river"] .paint{filter:brightness(.5) blur(12px)}
+
+
+.bondaxes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:13px 0}
+.submeter label{display:flex;justify-content:space-between;align-items:center;font-size:16px;line-height:1.85;color:#415d63}
+.submeter label b{color:#0b4149;font-weight:600}
+.submeter>div,.submeter i{display:block;border-radius:3px;height:6px;background:#2249521a}
+.submeter i{background:#248077}.submeter.heat i{background:#d09744}.submeter.hurt i{background:#b45451}
+.belowWater{margin:19px 0;background:#21545e0e;border:1px solid #24525225;border-radius:12px;padding:14px 19px;line-height:1.65;font-size:17px}
+.belowWater summary{color:#1b565b;cursor:pointer;font-weight:600}
+.belowWater li{margin:10px 0}
+.belowWater ol{padding-left:23px}
+.walk-ledger>div{display:flex;flex-wrap:wrap;margin-top:13px;gap:6px}
+.walk-hist{border:1px solid #133e4619;padding:8px 12px;border-radius:7px;background:#fff9ed;color:var(--ink);font-size:16px}
+.walk-hist:hover:enabled{background:#e0f5ea}.walk-hist small{margin-left:12px;color:#a05631}
+.tall .bondaxes{gap:8px}.tall .submeter label{font-size:14px}
+.tall .belowWater{font-size:15px;padding:12px}
+
+
+.otherwaters{position:absolute;z-index:3;left:50%;top:51%;transform:translate(-50%,-50%);display:flex;flex-direction:column;width:min(720px,94%);padding:26px 36px 20px;background:linear-gradient(145deg,#113542f7,#0a202dea);border:1px solid #efcda883;backdrop-filter:blur(16px);border-radius:18px;box-shadow:0 21px 55px #030e1890;max-height:77%;gap:16px}
+.otherwaters header small{font:15px var(--sans);letter-spacing:3px;color:#f5d1a4}
+.otherwaters h2{font:600 31px/1.45 var(--serif);letter-spacing:4px}
+.otherwaters header p,.otherwaters>p{font:16px/1.4 var(--sans);color:#c6d4d9}
+.return-beat,.side-current{gap:14px;justify-content:flex-start;text-align:left;padding:13px 18px;flex:none;border-radius:11px}
+.return-beat{color:#12313c;background:linear-gradient(120deg,#ffe5b7,#e9c68b);font:560 22px var(--serif)}
+.return-beat .avatar{width:45px;height:45px;border-radius:50%}
+.return-beat .ic,.side-current .ic{margin-left:auto;width:20px;height:20px}
+.otherwaters button small{display:block;font:500 14px var(--sans);opacity:.78;margin-top:4px}
+.possible{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;overflow-y:auto;min-height:0}
+.side-current{font:500 18px/1.4 var(--serif);background:#f9f5ed0e;border:1px solid #f7f4e72b}
+.side-current:hover{border-color:var(--gold);background:#ffedbd26}
+.side-current i{color:#f5d1a4;letter-spacing:.6px;font:italic 19px Georgia,serif}
+.side-current .ic{filter:var(--pale)}
+.tall .otherwaters{padding:20px 16px 18px;max-height:calc(100% - 188px);gap:10px}
+.tall .possible{grid-template-columns:1fr}
+.tall .otherwaters h2{font-size:24px}
+.tall .side-current,.tall .return-beat{padding:10px 13px}
+.tall .otherwaters>p,.tall .otherwaters header p{font-size:14px}
+.tall.compact .otherwaters header small,.tall.compact .otherwaters>p{display:none}
+
+
+.memory-links{grid-column:1/-1;margin:0 0 16px;padding:14px 18px;border-radius:8px;background:rgba(23,91,95,.065)}
+.memory-links>small{display:block;margin:5px 0 10px;color:#4f6767;font-size:14px}
+.memory-links>div{display:flex;gap:9px;flex-wrap:wrap}
+.memory-links .tiny{border:1px solid rgba(32,74,73,.2);background:#fffcf4;color:#274e50;font-size:14px;line-height:1.4;padding:8px 11px;text-align:left;white-space:normal}
+.memory-links .tiny:hover{background:#235257;color:white}
